@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英文語法學習系統：介係詞、動詞、時態與助動詞全解析</title>
+    <style>
+        /* 現代感網頁核心樣式設定 */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --bg-color: #f8f9fa;
+            --text-color: #333333;
+            --card-bg: #ffffff;
+            --table-header-bg: #34495e;
+            --timeline-bg: #ecf0f1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, "Microsoft JhengHei";
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding-bottom: 60px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #1a252f);
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+        }
+
+        nav {
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: var(--primary-color);
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+            background-color: #f0f4f8;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--secondary-color);
+            padding-left: 12px;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        h3 {
+            color: #2c3e50;
+            margin: 25px 0 10px 0;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        /* 重點標記 */
+        .highlight {
+            background-color: #f1c40f;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .grammar-term {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .note-tag {
+            background-color: #e74c3c;
+            color: white;
+            font-size: 0.75rem;
+            padding: 2px 6px;
+            border-radius: 3px;
+            margin-left: 8px;
+            font-weight: normal;
+        }
+
+        /* 條列清單 */
+        ul {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* 響應式表格樣式 */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 20px 0;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 650px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        th {
+            background-color: var(--table-header-bg);
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #f9fbfd;
+        }
+
+        /* 提示框樣式 */
+        .tip-box {
+            background-color: #e8f4fd;
+            border-left: 4px solid var(--secondary-color);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* 視覺化時間軸排版 */
+        .timeline-container {
+            background-color: var(--timeline-bg);
+            padding: 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+            text-align: center;
+            font-family: monospace;
+            font-size: 1.1rem;
+            color: #34495e;
+            border: 1px dashed #bdc3c7;
+        }
+
+        /* 頁尾 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 50px;
+        }
+
+        /* 響應式調整 */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            section { padding: 20px; }
+            nav { flex-direction: column; text-align: center; }
+            nav a { padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>英文語法核心指南</h1>
+        <p>掌握文法骨架：介係詞、動詞、動詞三態、時態判斷與助動詞的系統化學習</p>
+    </header>
+
+    <nav>
+        <a href="#prepositions">1. 介係詞</a>
+        <a href="#verbs">2. 動詞分類</a>
+        <a href="#verb-tenses">3. 動詞三態</a>
+        <a href="#tense-selection">4. 現在 vs 過去式判斷</a>
+        <a href="#auxiliary-verbs">5. 助動詞</a>
+    </nav>
+
+    <main>
+
+        <!-- 第一部分：介係詞 -->
+        <section id="prepositions">
+            <h2>1. 介係詞 (Prepositions)</h2>
+            <p>不要死背中文翻譯，要建立<strong>「空間與邏輯的畫面」</strong>。</p>
+            
+            <h3>A. 空間與時間的三劍客：in、on、at</h3>
+            <ul>
+                <li><strong>at（點）：</strong> 線性的精準點。例如：<em>at 9:00 AM</em>、<em>at the bus stop</em>。</li>
+                <li><strong>on（面）：</strong> 接觸表面、特定的日子。例如：<em>on Monday</em>、<em>on the table</em>。</li>
+                <li><strong>in（體）：</strong> 立體空間、大範圍、長時間。例如：<em>in July</em>、<em>in the box</em>、<em>in New York</em>。</li>
+            </ul>
+
+            <h3>B. 目的與方向的雙子星：to vs. for</h3>
+            <ul>
+                <li><strong>to（箭頭 →）：</strong> 強調<strong>終點、方向、直接接收對象</strong>。如 <em>Fly to Tokyo.</em></li>
+                <li><strong>for（愛心 ♡）：</strong> 強調<strong>目的、利益、交換原因</strong>。如 <em>I bought a gift for you.</em></li>
+            </ul>
+
+            <h3>C. 工具與方法：by</h3>
+            <ul>
+                <li><strong>表手段：</strong> <em>by train</em>（搭火車）、<em>by reading</em>（透過閱讀）。</li>
+                <li><strong>表期限：</strong> <em>by Friday</em>（在週五之前，最晚週五）。</li>
+            </ul>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>介係詞</th>
+                            <th>核心概念</th>
+                            <th>時間應用</th>
+                            <th>空間應用</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="grammar-term">at</span></td>
+                            <td>精準的點</td>
+                            <td>具體時刻 (at 3 PM)</td>
+                            <td>特定場所 (at school)</td>
+                        </tr>
+                        <tr>
+                            <td><span class="grammar-term">on</span></td>
+                            <td>平面的接觸</td>
+                            <td>星期、特定日期 (on Sunday)</td>
+                            <td>物體表面 (on the table)</td>
+                        </tr>
+                        <tr>
+                            <td><span class="grammar-term">in</span></td>
+                            <td>立體包圍/大範圍</td>
+                            <td>月份、年份、季節 (in 2026)</td>
+                            <td>空間內部、城鎮 (in Taipei)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 第二部分：動詞 -->
+        <section id="verbs">
+            <h2>2. 動詞 (Verbs) — 句子的靈魂與心臟</h2>
+            <p>英文句子裡<span class="highlight">一定要有動詞</span>。主要分為三大類：</p>
+
+            <h3>A. 連繫動詞 (Linking Verbs / Be 動詞)</h3>
+            <p>用來「連結」主詞和後面的狀態（形容詞或名詞），最常見的就是 Be 動詞 (am, is, are)。</p>
+            <ul>
+                <li><em>He <span class="grammar-term">is</span> a student.</em></li>
+                <li><em>The food <span class="grammar-term">smells</span> good.</em></li>
+            </ul>
+
+            <h3>B. 及物動詞 (Transitive Verbs)</h3>
+            <p>動作必須有一個<strong>「接受動作的對象」（受詞）</strong>，意思才完整。</p>
+            <ul>
+                <li><em>I <span class="grammar-term">like</span> <span class="highlight">cats</span>.</em>（cats 是受詞）</li>
+            </ul>
+
+            <h3>C. 不及物動詞 (Intransitive Verbs)</h3>
+            <p>動作本身意思已經完整，<strong>後面不需要接受詞</strong>。若要接對象，必須加上「介係詞」。</p>
+            <ul>
+                <li><em>The baby <span class="grammar-term">cried</span>.</em></li>
+                <li><em>He <span class="grammar-term">shouted</span> <span class="highlight">at</span> me.</em>（shouted 為不及物，需搭配介係詞 at）</li>
+            </ul>
+        </section>
+
+        <!-- 第三部分：動詞三態 -->
+        <section id="verb-tenses">
+            <h2>3. 動詞三態 (Verb Conjugation)</h2>
+            <p>英文動詞具有三態：<strong>原形 (V)</strong>、<strong>過去式 (Past)</strong>、<strong>過去分詞 (P.P.)</strong>。用來建構不同的時態與被動語態。</p>
+
+            <h3>A. 規則變化：字尾加 -ed</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>規則種類</th>
+                            <th>變化方式</th>
+                            <th>原形 (V)</th>
+                            <th>過去式 (Past)</th>
+                            <th>過去分詞 (P.P.)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>一般動詞</strong></td>
+                            <td>直接加 ed</td>
+                            <td>walk (走)</td>
+                            <td>walked</td>
+                            <td>walked</td>
+                        </tr>
+                        <tr>
+                            <td><strong>字尾為 e</strong></td>
+                            <td>直接加 d</td>
+                            <td>live (住)</td>
+                            <td>lived</td>
+                            <td>lived</td>
+                        </tr>
+                        <tr>
+                            <td><strong>字尾為「子音 + y」</strong></td>
+                            <td>去 y 加 ied</td>
+                            <td>study (讀)</td>
+                            <td>studied</td>
+                            <td>studied</td>
+                        </tr>
+                        <tr>
+                            <td><strong>短母音 + 單子音</strong></td>
+                            <td>重複字尾加 ed</td>
+                            <td>stop (停)</td>
+                            <td>stopped</td>
+                            <td>stopped</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>B. 不規則變化：四大核心模型</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>模型分類</th>
+                            <th>特點說明</th>
+                            <th>原形 (V)</th>
+                            <th>過去式 (Past)</th>
+                            <th>過去分詞 (P.P.)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>AAA 型</strong></td>
+                            <td>三態完全同形</td>
+                            <td>cut (剪)</td>
+                            <td>cut</td>
+                            <td>cut <span class="note-tag">註：read同形但變音</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>ABB 型</strong></td>
+                            <td>過去式與 P.P. 同形</td>
+                            <td>buy (買)</td>
+                            <td>bought</td>
+                            <td>bought</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ABC 型</strong></td>
+                            <td>三態拼字完全不同</td>
+                            <td>speak (說)</td>
+                            <td>spoke</td>
+                            <td>spoken</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ABA 型</strong></td>
+                            <td>原形與 P.P. 同形</td>
+                            <td>come (來)</td>
+                            <td>came</td>
+                            <td>come</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 第四部分：現在式 vs 過去式判斷心法 (新加入) -->
+        <section id="tense-selection">
+            <h2>4. 時態判斷心法：現在式 vs 過去式</h2>
+            <p>要決定使用現在式還是過去式，核心在於判斷<strong>「動作發生的時間點」</strong>以及<strong>「該動作與當下的關係」</strong>。</p>
+            
+            <div class="timeline-container">
+                過去式 (過去發生且已結束) ◄── [ 過去 ] ───► ◄─── [ 現在 ] ──► 現在式 (習慣、事實、常態)
+            </div>
+
+            <h3>A. 依據時間副詞（時間關鍵字）判斷</h3>
+            <p>句子中若出現明確的時間指標，是判斷時態最直接的依據：</p>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>時態種類</th>
+                            <th>核心概念</th>
+                            <th>常見時間關鍵字 (Time Markers)</th>
+                            <th>實戰例句</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="grammar-term">現在式</span></td>
+                            <td>重複的習慣、頻率、現在的狀態</td>
+                            <td>every day, always, usually, often, sometimes, now</td>
+                            <td>I play basketball <span class="highlight">every day</span>.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="grammar-term">過去式</span></td>
+                            <td>動作發生在過去，且<span class="highlight">現在已結束</span></td>
+                            <td>yesterday, ... ago, last night, in 2020, when I was young</td>
+                            <td>We visited Tokyo <span class="highlight">last year</span>.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>B. 無時間副詞時：依據「本質邏輯」判斷</h3>
+            <ul>
+                <li><strong>使用【現在式】的時機：</strong> 敘述「大自然的真理、不變的事實、或目前的常態」。
+                    <br><em>- The sun <span class="grammar-term">rises</span> in the east.</em> (真理)
+                    <br><em>- Water <span class="grammar-term">boils</span> at 100°C.</em> (科學事實)
+                </li>
+                <li><strong>使用【過去式】的時機：</strong> 純粹講述一件「過去發生的故事/事件」，且暗示<strong>現在已經不是這樣了</strong>。
+                    <br><em>- I <span class="grammar-term">found</span> a dollar on the street.</em> (單純敘述過去發生的動作)
+                </li>
+            </ul>
+
+            <h3>C. 經典情境直覺對比</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>句子範例</th>
+                            <th>使用時態</th>
+                            <th>背後隱含的情境與意思</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>I <strong>live</strong> in Taipei.</td>
+                            <td>現在式</td>
+                            <td>這是我的目前常態。👉 <span class="highlight">我「現在」住在台北。</span></td>
+                        </tr>
+                        <tr>
+                            <td>I <strong>lived</strong> in Taipei.</td>
+                            <td>過去式</td>
+                            <td>這件事已結束。👉 <span class="highlight">我「以前」住過台北（暗示現在不住這了）。</span></td>
+                        </tr>
+                        <tr style="border-top: 2px solid #e0e0e0;">
+                            <td>She <strong>is</strong> single.</td>
+                            <td>現在式</td>
+                            <td>描述當前狀態。👉 <span class="highlight">她目前還是單身。</span></td>
+                        </tr>
+                        <tr>
+                            <td>She <strong>was</strong> single.</td>
+                            <td>過去式</td>
+                            <td>過去的狀態。👉 <span class="highlight">她以前是單身（隱含意思：她現在結婚或談戀愛了）。</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 第五部分：助動詞 -->
+        <section id="auxiliary-verbs">
+            <h2>5. 助動詞 (Auxiliary Verbs) — 動詞的隱形幫手</h2>
+            <p>功能是協助主要動詞形成「否定句」、「疑問句」、「時態」或表達「語氣」。</p>
+
+            <h3>A. 基本助動詞 (do, be, have)</h3>
+            <ul>
+                <li><strong>do / does / did：</strong> 用於一般動詞的否定與疑問。<em><span class="grammar-term">Do</span> you like code?</em></li>
+                <li><strong>be (am/is/are)：</strong> 形成「進行式」或「被動語態」。<em>He <span class="grammar-term">is</span> running.</em></li>
+                <li><strong>have / has / had：</strong> 形成「完成式」。<em>I <span class="grammar-term">have</span> written it.</em></li>
+            </ul>
+
+            <h3>B. 情態助動詞（後面必接原形動詞）</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>情態助動詞</th>
+                            <th>表達語氣/核心功能</th>
+                            <th>經典例句</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="grammar-term">can / could</span></td>
+                            <td>能力、許可、委婉請求</td>
+                            <td>I <span class="grammar-term">can</span> speak English.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="grammar-term">will / would</span></td>
+                            <td>意願、未來的打算</td>
+                            <td>They <span class="grammar-term">will</span> visit us tomorrow.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="grammar-term">must</span></td>
+                            <td>強烈的義務、百分之百的推測</td>
+                            <td>You <span class="grammar-term">must</span> wear a seatbelt.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="grammar-term">should</span></td>
+                            <td>建議、應該要做的事</td>
+                            <td>We <span class="grammar-term">should</span> start early.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 英文語法數位學習網網頁版. Built with HTML5 & CSS3.</p>
+    </footer>
+
+</body>
+</html>

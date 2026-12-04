@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>2026 牧養同工退修會</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Noto Sans TC',sans-serif;
+      line-height:1.8;
+      color:#333;
+      background:#f5f7fb;
+    }
+
+    a{
+      text-decoration:none;
+    }
+
+    img{
+      width:100%;
+      display:block;
+    }
+
+    /* Hero */
+    .hero{
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+      url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1400') center/cover no-repeat;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      font-weight:700;
+    }
+
+    .hero-content p{
+      font-size:1.3rem;
+      margin-bottom:35px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 36px;
+      background:#ffffff;
+      color:#222;
+      border-radius:50px;
+      font-weight:bold;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:#ffd54f;
+      transform:translateY(-3px);
+    }
+
+    /* Section */
+    section{
+      padding:90px 10%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .section-title h2{
+      font-size:2.5rem;
+      color:#222;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#777;
+    }
+
+    /* Cards */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 8px 25px rgba(0,0,0,.08);
+      transition:.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .card-content{
+      padding:28px;
+    }
+
+    .card-content h3{
+      margin-bottom:15px;
+      color:#222;
+    }
+
+    /* Timeline */
+    .timeline{
+      position:relative;
+      max-width:800px;
+      margin:auto;
+    }
+
+    .timeline::before{
+      content:'';
+      position:absolute;
+      left:50%;
+      width:4px;
+      height:100%;
+      background:#d6d6d6;
+      transform:translateX(-50%);
+    }
+
+    .timeline-item{
+      width:50%;
+      padding:20px 40px;
+      position:relative;
+    }
+
+    .timeline-item:nth-child(odd){
+      left:0;
+      text-align:right;
+    }
+
+    .timeline-item:nth-child(even){
+      left:50%;
+    }
+
+    .timeline-content{
+      background:white;
+      padding:25px;
+      border-radius:18px;
+      box-shadow:0 5px 20px rgba(0,0,0,.08);
+    }
+
+    .timeline-content h4{
+      margin-bottom:10px;
+      color:#1565c0;
+    }
+
+    /* CTA */
+    .cta{
+      background:linear-gradient(135deg,#1565c0,#42a5f5);
+      color:white;
+      text-align:center;
+      border-radius:30px;
+      padding:70px 30px;
+    }
+
+    .cta h2{
+      font-size:2.5rem;
+      margin-bottom:20px;
+    }
+
+    .cta p{
+      margin-bottom:30px;
+    }
+
+    .cta .btn{
+      background:white;
+    }
+
+    /* Footer */
+    footer{
+      background:#111;
+      color:#aaa;
+      text-align:center;
+      padding:30px;
+      font-size:.95rem;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+
+      .hero-content h1{
+        font-size:2.5rem;
+      }
+
+      .timeline::before{
+        left:20px;
+      }
+
+      .timeline-item{
+        width:100%;
+        left:0 !important;
+        padding-left:60px;
+        padding-right:20px;
+        text-align:left !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-content" data-aos="fade-up">
+      <h1>2026 牧養同工退修會</h1>
+      <p>
+        重新得力・同行建造・回到起初的呼召
+      </p>
+
+      <a href="#signup" class="btn">
+        立即報名
+      </a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section>
+    <div class="section-title" data-aos="fade-up">
+      <h2>退修會介紹</h2>
+      <p>在忙碌服事中，重新回到主面前</p>
+    </div>
+
+    <div class="grid">
+
+      <div class="card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1504052434569-70ad5836ab65?q=80&w=1200" alt="">
+        <div class="card-content">
+          <h3>活動異象</h3>
+          <p>
+            透過敬拜、分享與安靜等候，
+            幫助牧養同工重新得力，
+            在服事中再次經歷神。
+          </p>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=1200" alt="">
+        <div class="card-content">
+          <h3>核心經文</h3>
+          <p>
+            「但那等候耶和華的，
+            必重新得力。」
+            （以賽亞書40:31）
+          </p>
+        </div>
+      </div>
+
+      <div class="card" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1200" alt="">
+        <div class="card-content">
+          <h3>退修內容</h3>
+          <p>
+            包含信息分享、
+            小組交通、
+            安靜靈修、
+            團隊建立與代禱服事。
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section style="background:#eef3fa;">
+    <div class="section-title" data-aos="fade-up">
+      <h2>活動行程</h2>
+      <p>兩天一夜退修安排</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-content">
+          <h4>Day 1｜09:00</h4>
+          <p>報到與敬拜</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-content">
+          <h4>Day 1｜11:00</h4>
+          <p>主題信息分享</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-content">
+          <h4>Day 1｜15:00</h4>
+          <p>分組交流與禱告</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-content">
+          <h4>Day 2｜10:00</h4>
+          <p>異象分享與差遣</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Speaker -->
+  <section>
+    <div class="section-title" data-aos="fade-up">
+      <h2>講員介紹</h2>
+      <p>邀請牧者與同工分享生命信息</p>
+    </div>
+
+    <div class="grid">
+
+      <div class="card" data-aos="zoom-in">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200" alt="">
+        <div class="card-content">
+          <h3>吳至新牧師</h3>
+          <p>
+            長期投入教會牧養與門徒訓練，
+            關注教會更新與牧者生命建造。
+          </p>
+        </div>
+      </div>
+
+      <div class="card" data-aos="zoom-in" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200" alt="">
+        <div class="card-content">
+          <h3>牧養團隊</h3>
+          <p>
+            透過生命見證與分享，
+            一同建造合一服事團隊。
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="signup">
+    <div class="cta" data-aos="zoom-in">
+      <h2>歡迎參加退修會</h2>
+
+      <p>
+        一起在主裡重新得力，
+        經歷更新與合一。
+      </p>
+
+      <a href="#" class="btn">
+        線上報名
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 信義會靈糧堂 ｜ All Rights Reserved
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration:1000,
+      once:true
+    });
+  </script>
+
+</body>
+</html>
